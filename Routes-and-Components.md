@@ -1,14 +1,3 @@
-## Frontend Routes
-* `/`
-* `/login`
-* `/signup`
-* `/home`
-* `/users/:username`
-* `/sound/:id`
-* `/make_noise` (create modal)
-
- ---------
-
 ## Backend Routes
 ### `users`
 * `GET api/users/:id` - returns a user
@@ -34,4 +23,25 @@
 * `GET api/likes/:sound_id` - returns a list of user ids that that like the sound
 * `POST api/likes` - creates a follow
 * `DELETE api/likes/:id` - deletes a like (only available to `current_user`)
+
+ ---------
+
+## Frontend Routes
+* `/`
+  * `LandingPage`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * SessionForm
+* `/home`
+  * `Home`
+    * `SoundIndex`
+* `/users/:username`
+  * `UserProfile`
+* `/sound/:id`
+  * `SoundShow`
+* `/sound/new` or `/make_noise` (create modal)
+  * `SoundForm`
+* `/sound/edit`
+  * `SoundForm`
 
