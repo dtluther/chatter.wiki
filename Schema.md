@@ -20,6 +20,7 @@ Field Name | Type | Details
 id | integer | primary key, not null
 user id | integer | foreign key, not null, indexed
 text | string | not null, max length = 240
+previous sound id | id | 
 created at | datetime | not null
 updated at | datetime | not null
 
