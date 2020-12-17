@@ -42,6 +42,6 @@
   * `SoundShow`
 * `/sound/new` or `/make_noise` (create modal)
   * `SoundForm`
-* `/sound/edit`
+* `/sound/:sound_id/edit`
   * `SoundForm`
 
