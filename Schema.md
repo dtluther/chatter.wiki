@@ -29,9 +29,10 @@ Field | Type | Details
 --- | --- | ---
 id | integer | primary key, not null
 follower id | integer | foreign key from users table, not null, indexed
-followee id | integer | ditto
+followee id | integer | foreign key from users table, not null, indexed
 created at | datetime | not null
 updated at | datetime | not null
+* `follower` and `followee` come from the `users` table
 
 `likes (joins table)`
 ---
